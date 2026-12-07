@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<body style="margin:0; background:#000">
+
+<img id="p" src="photo1.jpg" style="width:100vw; height:100vh; object-fit:contain">
+
+<script>
+  const fotos = ['photo1.jpg', 'photo2.jpg', 'photo3.jpg'];
+  let i = 0;
+
+  setInterval(() => {
+    i = (i + 1) % fotos.length;
+    p.src = fotos[i];
+  }, 3000);
+</script>
+
+</body>
+</html>
