@@ -29,7 +29,9 @@ document.write(
     ' ' +
     '<button onclick="location.href=\'рпрап.html\'">30.11</button>'+
     ' ' +
-    '<button onclick="location.href=\'slide.html\'">slide</button>'
+    '<button onclick="location.href=\'slide.html\'">slide</button>'+
+     ' ' +
+    '<button onclick="location.href=\'фотк.html\'">14.12</button>'
 );
 
 
