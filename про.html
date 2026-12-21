@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Лаба</title>
+  <style>
+    div {
+      margin: 50px;
+      display: inline-block;
+      transform: rotate(45deg);
+    }
+    #kvadrat1 {
+      width: 50px;
+      height: 50px;
+      background: red;
+    }
+    #kvadrat2 {
+      width: 80px;
+      height: 80px;
+      background: blue;
+    }
+    #kvadrat3 {
+      width: 110px;
+      height: 110px;
+      background: green;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="kvadrat1"></div>
+  <div id="kvadrat2"></div>
+  <div id="kvadrat3"></div>
+
+  <script>
+    var k1 = document.getElementById("kvadrat1");
+    var k2 = document.getElementById("kvadrat2");
+    var k3 = document.getElementById("kvadrat3");
+
+    // 1. Клик
+    k1.onclick = function() {
+      k1.style.background = "yellow"; // цвет
+      k1.style.borderRadius = "50%"; // форма (круг)
+      k1.style.marginTop = "100px"; // положение
+    };
+
+    // 2. Наведение мышки
+    k2.onmouseover = function() {
+      k2.style.background = "pink"; // цвет
+      k2.style.width = "150px"; // форма (прямоугольник)
+      k2.style.marginLeft = "120px"; // положение
+    };
+
+    // 3. Двойной клик
+    k3.ondblclick = function() {
+      k3.style.background = "black"; // цвет
+      k3.style.borderRadius = "20px"; // форма (скруглил)
+      k3.style.transform = "rotate(0deg)"; // положение (повернул обратно)
+    };
+  </script>
+
+</body>
+</html>
