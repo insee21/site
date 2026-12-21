@@ -33,7 +33,9 @@ document.write(
      ' ' +
     '<button onclick="location.href=\'фотк.html\'">foto14.12</button>'+
     ' ' +
-    '<button onclick="location.href=\'tema.html\'">tema14.12</button>'
+    '<button onclick="location.href=\'tema.html\'">tema14.12</button>'+
+    ' ' +
+    '<button onclick="location.href=\'про.html\'">21.12</button>'
 );
 
 
